@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+    <title>Algoritmos de Ordenamento</title>
+</head>
+<body>
+
+<div class="container">
+    <h2>Algoritmos de Ordenação</h2>
+
+    <input type="text" id="numeros" placeholder="Digite números separados por vírgula: ex: 5,3,8,1,9">
+
+    <div>
+        <button onclick="usarBubble()">Bubble Sort</button>
+        <button onclick="usarSelection()">Selection Sort</button>
+        <button onclick="usarInsertion()">Insertion Sort</button>
+        <button onclick="usarMerge()">Merge Sort</button>
+    </div>
+
+    <div class="result-box">
+        <p><strong>Original:</strong> <span id="original"></span></p>
+        <p><strong>Ordenado:</strong> <span id="ordenado"></span></p>
+    </div>
+</div>
+
+</body>
+</html>
